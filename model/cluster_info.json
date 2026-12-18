@@ -1,0 +1,32 @@
+{
+  "0": {
+    "name": "Average Mature Customers",
+    "description": "Medium income and medium spending, older age.",
+    "action": "Family offers, comfort and quality products."
+  },
+  "1": {
+    "name": "Average Young Customers",
+    "description": "Medium income and medium spending, younger age.",
+    "action": "Social media campaigns and bundles."
+  },
+  "2": {
+    "name": "Careful Rich Customers",
+    "description": "High income but low spending. They can spend more but are not convinced.",
+    "action": "Targeted promotions, premium and quality-focused campaigns to increase their spending."
+  },
+  "3": {
+    "name": "VIP Customers",
+    "description": "High income and high spending. Your best customers.",
+    "action": "Loyalty program, early access to new products, premium offers."
+  },
+  "4": {
+    "name": "Budget Enthusiasts",
+    "description": "Low income but high spending. They love shopping.",
+    "action": "Discounts, installment offers and trendy products."
+  },
+  "5": {
+    "name": "Low Activity Customers",
+    "description": "Low income and low spending.",
+    "action": "Low-cost campaigns and basic coupons. Do not over-invest here."
+  }
+}
